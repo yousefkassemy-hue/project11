@@ -7,41 +7,62 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+
+
     <div class="container">
 
-    <h1>🟢 Task: Control Timed Actions on the Page</h1>
+    <h1>🟢 Interactive Web Page</h1>
 
-    <h2></h2>
 
-    <div class="card">
-        <h3>1. Show Message After 3 Seconds</h3>
-        <button onclick="showMessage()">Start</button>
-        <p id="msg1"></p>
-    </div>
+    <section>
+        <h2> Theme Controller</h2>
+        <button onclick="changeTheme('dark')">Dark Mode</button>
+        <button onclick="changeTheme('light')">Light Mode</button>
+        <button onclick="changeTheme('blue')">Blue Mode</button>
+    </section>
 
-    <div class="card">
-        <h3>2. Start / Cancel Timeout</h3>
 
-        <button onclick="startTimeout()">Start Timeout</button>
-        <button onclick="cancelTimeout()">Cancel Timeout</button>
 
-        <p id="msg2"></p>
-    </div>
+    <section>
+        <h2> Welcome Message</h2>
+        <button onclick="welcome()">Enter Your Name</button>
+        <p id="name"></p>
+    </section>
 
-    <div class="card">
-        <h3>3. Counter</h3>
 
-        <button onclick="startCounter()">Start Counter</button>
-        <button onclick="stopCounter()">Stop Counter</button>
+    <section>
+        <h2> Click Counter</h2>
+        <button onclick="countClick()">Click Me</button>
+        <p>Count: <span id="counter">0</span></p>
+    </section>
 
-        <p id="counter">0</p>
-    </div>
+
+
+    <section>
+        <h2> Key Display</h2>
+        <p>Pressed Key: <span id="key">None</span></p>
+    </section>
+
+
+
+    <section>
+        <h2> Scroll Message</h2>
+        <p id="scrollMsg"></p>
+        <div class="space"></div>
+    </section>
+
+
+
+    <section>
+        <h2> Window Info</h2>
+        <button onclick="windowInfo()">Show Window Size</button>
+        <p id="window"></p>
+    </section>
+
 
 </div>
-
-
-
-
+    
 
 
 

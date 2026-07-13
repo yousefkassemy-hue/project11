@@ -1,65 +1,57 @@
+let counter = 0;
 
 
-function showMessage(){
 
-    setTimeout(function(){
+function changeTheme(mode){
 
-        document.getElementById("msg1").innerHTML =
-        "Hello! 3 Seconds Passed.";
-
-    },3000);
+    document.body.className = mode;
 
 }
 
 
 
+function welcome(){
 
-let timeoutID;
+    let name = prompt("Enter Your Name");
 
-function startTimeout(){
-
-    document.getElementById("msg2").innerHTML="Waiting...";
-
-    timeoutID = setTimeout(function(){
-
-        document.getElementById("msg2").innerHTML =
-        "5 Seconds Finished.";
-
-    },5000);
-
-}
-
-function cancelTimeout(){
-
-    clearTimeout(timeoutID);
-
-    document.getElementById("msg2").innerHTML =
-    "Timeout Cancelled.";
+    document.getElementById("name").innerHTML =
+    "Welcome " + name;
 
 }
 
 
 
+function countClick(){
 
-let count = 0;
-let intervalID;
+    counter++;
 
-function startCounter(){
-
-    clearInterval(intervalID);
-
-    intervalID = setInterval(function(){
-
-        count++;
-
-        document.getElementById("counter").innerHTML = count;
-
-    },1000);
+    document.getElementById("counter").innerHTML = counter;
 
 }
 
-function stopCounter(){
 
-    clearInterval(intervalID);
+
+document.addEventListener("keydown", function(event){
+
+    document.getElementById("key").innerHTML =
+    event.key;
+
+});
+
+
+window.addEventListener("scroll", function(){
+
+    document.getElementById("scrollMsg").innerHTML =
+    "You are scrolling";
+
+});
+
+
+
+function windowInfo(){
+
+    document.getElementById("window").innerHTML =
+    "Inner Height: " + window.innerHeight +
+    "<br>Outer Height: " + window.outerHeight;
 
 }
